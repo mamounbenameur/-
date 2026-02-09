@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Study Break 🧸</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;900&family=Pacifico&display=swap"
+        rel="stylesheet">
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div id="app">
+        <!-- Screen 1: Landing -->
+        <section id="landing" class="screen active">
+            <div class="content-box">
+                <h1 class="title">⚠️ Distraction Alert ⚠️</h1>
+                <p class="subtitle">You have been caught procrastinating.</p>
+                <div class="mascot">🙈</div>
+                <p class="desc">Since you're here, you might as well take a <b>cute</b> break.</p>
+                <button id="start-btn" class="btn-main">Okay, 2 minutes! ⏱️</button>
+            </div>
+            <div class="bg-blob blob-1"></div>
+            <div class="bg-blob blob-2"></div>
+        </section>
+
+        <!-- Screen 2: Flirty Quiz -->
+        <section id="quiz-screen" class="screen hidden">
+            <div class="content-box">
+                <div class="progress-dots">
+                    <span class="dot active"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                </div>
+                <h2 id="question-text">Guessing time!</h2>
+                <div id="options-container" class="options-grid">
+                    <!-- JS fills this -->
+                </div>
+                <p id="quiz-feedback" class="feedback"></p>
+            </div>
+        </section>
+
+        <!-- Screen 3: Card Game -->
+        <section id="game-screen" class="screen hidden">
+            <div class="content-box">
+                <h2>Match the Vibes! 🃏</h2>
+                <p class="mini-text">Find all pairs to unlock your freedom.</p>
+                <div class="memory-grid" id="memory-grid">
+                    <!-- JS fills this -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Screen 4: Final Message -->
+        <section id="final-screen" class="screen hidden">
+            <div class="content-box alert-box">
+                <h1>🚨 TIME IS UP! 🚨</h1>
+                <div class="alarm-icon">⏰</div>
+                <p class="urgent-msg">
+                 Okay okay, fun’s over, genius 🧠  
+                Go save the world by studying <b>physique</b> before the clock strikes chaos! ⏰  
+                Tikkkk... tooookkk... destiny waits( sinusoidale is callliiinnnnggg hhh ) 😏 
+
+                </p>
+
+
+>
+                <div class="floating-physics">⚛️</div>
+                <div class="floating-physics" style="left:80%; animation-delay:1s;">🍎</div>
+                <div class="floating-physics" style="top:80%; animation-delay:2s;">�</div>
+            </div>
+        </section>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
